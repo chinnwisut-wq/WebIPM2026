@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-16T09:16:32.313Z",
+  "updatedAt": "2026-11-23T10:30:48.852Z",
   "generatedBy": "github-actions-rss-fallback",
   "items": [
     {
@@ -11,10 +11,10 @@
     },
     {
       "category": "Cybersecurity",
-      "title": "Impersonating IT support: how threat actors turn a remote session into enterprise-wide access",
-      "summary": "ข่าวจากแหล่งภายนอกนี้เกี่ยวข้องกับความปลอดภัยไซเบอร์และโครงสร้างเครือข่ายองค์กร: Impersonating IT support: how threat actors turn a remote session into enterprise-wide access",
-      "sourceName": "Microsoft",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdnFlV0stalFmbnliSno0TlhBTm5rSzFzdWNBMjZmZWpLSjV6UXNrelpxZ3VzQ21xZERzSmpqeUZsOU5IZHVJX2g3VHp4LXJ0M09mbWs3YWR6eVNicGJadkxKTUFXODdWVlktMXlDdDZIOVhrRDBrSnAzVmhEMm5vZG9ZVGhSNHJRR05IWmdwNHp0STkyaGhKTHEwM0tCRno2QzhUMzFfWWxsQ1V2VThCWEUzMll2ZW5ob2JsTDlpbUNkZFI4LXprbjVySjQtWVItall3S2xhMmJvdC1Z?oc=5"
+      "title": "Palo Alto Networks Acquires Applied Compute for US$4.5bn",
+      "summary": "ข่าวจากแหล่งภายนอกนี้เกี่ยวข้องกับความปลอดภัยไซเบอร์และโครงสร้างเครือข่ายองค์กร: Palo Alto Networks Acquires Applied Compute for US$4.5bn",
+      "sourceName": "Cyber Magazine",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcmlTa21vUFZZMlNKeVlDVzBuelNweHViOERPRnRLeTVmck11ZnBoMThKYk9nMzBQWk00UE0wYkdCODZMdnlMQndRWGZSVldiRmU1TW8tSkdXMFd5cjNfMkdKNm10NE5aZWhwQlRDMXUxRW5JZW1GTnJrUm1tdHk0ZkF2Y0JKN2p5RVJHRm9kS2M?oc=5"
     },
     {
       "category": "Access Control",
@@ -25,10 +25,10 @@
     },
     {
       "category": "AIOC & Analytics",
-      "title": "DHS’s Domestic Surveillance, Data Collection, and Analytics Tools",
-      "summary": "ข่าวจากแหล่งภายนอกนี้เกี่ยวข้องกับศูนย์ควบคุมอัจฉริยะ, Video Analytics, LPR และการตรวจจับเหตุการณ์: DHS’s Domestic Surveillance, Data Collection, and Analytics Tools",
-      "sourceName": "Brennan Center for Justice",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMGRNckhfcDYtVWk4bDV6cDk1Yk9VeEdCcWoyakc3VG91cTYtWTJmZGxtTTJidU83aVQzOWY0a2FWZl9YcmRsNGhzRzdva1JoRUQzZ2NmdmdVWExFV2N5dzBVTGhnM2FfZjh3MVVVdlVIM01aalJMWVEyalpPbF9lNTlDdVIxbW9VRm9DTnpoTWVQWFhSdnZvUzhJYW5iNzBQQlpIaWVjMlRTazRoUGVZdXV3R2s1eGlTTUE?oc=5"
+      "title": "Lumana and HiveWatch Connect AI Video Alerts With Security Operations",
+      "summary": "ข่าวจากแหล่งภายนอกนี้เกี่ยวข้องกับศูนย์ควบคุมอัจฉริยะ, Video Analytics, LPR และการตรวจจับเหตุการณ์: Lumana and HiveWatch Connect AI Video Alerts With Security Operations",
+      "sourceName": "Unite.AI",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82Zk9qb1JkRXV1VjJLMS1yOXRGWVdyeG9XVUhQOHBjXzN4UmJVSFNaSTZnZVFNQ0VJRHpoRlhZZ190ak9sazNzTHRKQkJPZVpFQmY2eXJJeXFiOXVtRzJaUDN6YXFNa3dtZDg4bTlJN25mZzd3ZkE?oc=5"
     },
     {
       "category": "Drone & Radar",
