@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-23T10:30:48.852Z",
+  "updatedAt": "2026-11-30T11:19:21.410Z",
   "generatedBy": "github-actions-rss-fallback",
   "items": [
     {
@@ -11,10 +11,10 @@
     },
     {
       "category": "Cybersecurity",
-      "title": "Palo Alto Networks Acquires Applied Compute for US$4.5bn",
-      "summary": "ข่าวจากแหล่งภายนอกนี้เกี่ยวข้องกับความปลอดภัยไซเบอร์และโครงสร้างเครือข่ายองค์กร: Palo Alto Networks Acquires Applied Compute for US$4.5bn",
-      "sourceName": "Cyber Magazine",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcmlTa21vUFZZMlNKeVlDVzBuelNweHViOERPRnRLeTVmck11ZnBoMThKYk9nMzBQWk00UE0wYkdCODZMdnlMQndRWGZSVldiRmU1TW8tSkdXMFd5cjNfMkdKNm10NE5aZWhwQlRDMXUxRW5JZW1GTnJrUm1tdHk0ZkF2Y0JKN2p5RVJHRm9kS2M?oc=5"
+      "title": "The SASE “Trilemma”: How Regulated Enterprises are Navigating Digital Sovereignty, Resilience, and Global Cyber Threat Intelligence",
+      "summary": "ข่าวจากแหล่งภายนอกนี้เกี่ยวข้องกับความปลอดภัยไซเบอร์และโครงสร้างเครือข่ายองค์กร: The SASE “Trilemma”: How Regulated Enterprises are Navigating Digital Sovereignty, Resilience, and Global Cyber Threat Intelligence",
+      "sourceName": "Palo Alto Networks",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQWE5sdEZPOWg4STFlb0FpOFNaajhsUExOOF9sbkJCdTVwTnp0TFhpSncxb0QtSnZaRGdfaTc0ZVhqWG1RV0NsSFdsT3lHUnd5V2RobTlhanh1dXNRSTY5dXhEUG1jY25qV09JWEdzQ2E1ak9yRFIxcUJ3LVBlbFJCYnZZaWdTWFJ4NUxWRk1OZ1czTzNldVUyZkhEQlFLTGlOdVEwWXBRRmktVjYwQ1ZYRlpvb2FJOEVEdnZhUGJJVG96OVdES2gya2o2V3VHSEplT3FhWHNacjBvNTU3NUlGU0d3cXkwcFdGMTVOWWw0NFlwdDJMT2dOWVFINXBEQnVCT1Rn?oc=5"
     },
     {
       "category": "Access Control",
@@ -25,17 +25,17 @@
     },
     {
       "category": "AIOC & Analytics",
-      "title": "Lumana and HiveWatch Connect AI Video Alerts With Security Operations",
-      "summary": "ข่าวจากแหล่งภายนอกนี้เกี่ยวข้องกับศูนย์ควบคุมอัจฉริยะ, Video Analytics, LPR และการตรวจจับเหตุการณ์: Lumana and HiveWatch Connect AI Video Alerts With Security Operations",
-      "sourceName": "Unite.AI",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82Zk9qb1JkRXV1VjJLMS1yOXRGWVdyeG9XVUhQOHBjXzN4UmJVSFNaSTZnZVFNQ0VJRHpoRlhZZ190ak9sazNzTHRKQkJPZVpFQmY2eXJJeXFiOXVtRzJaUDN6YXFNa3dtZDg4bTlJN25mZzd3ZkE?oc=5"
+      "title": "Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM",
+      "summary": "ข่าวจากแหล่งภายนอกนี้เกี่ยวข้องกับศูนย์ควบคุมอัจฉริยะ, Video Analytics, LPR และการตรวจจับเหตุการณ์: Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM",
+      "sourceName": "Microsoft",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcFE2R3dwZTZXNHpTbnY4RHR6YzBzWkhYTndBTGxZMjQyS2xKWkJ4VGdBNHFpUjFYM3p6VElBTU9Nb09KZGRtbFA5MWZyNEZfVzlUUkRYb1dQQkl6amd4WU5YTDJPdVBGMmtFSGxSYldMTGJ5cE5KZjR2Um1sRXdDcV9vZmVicEFXeWFCR0ZjNElHYzlHUXRwYUg0UlJET3NzVC1XcWFoRmtYWllwaHBKZmtMVERyU1pQSGRvZ0pkVjBZU3Vv?oc=5"
     },
     {
       "category": "Drone & Radar",
-      "title": "Defense Ministry orders Magos drone detection radar systems",
-      "summary": "ข่าวจากแหล่งภายนอกนี้เกี่ยวข้องกับการตรวจจับโดรน เรดาร์ และความปลอดภัยรอบพื้นที่: Defense Ministry orders Magos drone detection radar systems",
+      "title": "The Jerusalem Post",
+      "summary": "ข่าวจากแหล่งภายนอกนี้เกี่ยวข้องกับการตรวจจับโดรน เรดาร์ และความปลอดภัยรอบพื้นที่: The Jerusalem Post",
       "sourceName": "The Jerusalem Post",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9iUzNabnBHX2tqd1kwVlhaRC1IQnhQWEpOeTlEc1JBSnlXczhGdnVUTjljWVdvZ0JON0JPRkxpZHdfOFhPNmhEaUpSNDhBb29EZWpIc0tvTDV2U190NzR4WmtwNA?oc=5"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56MGR0X3YtVEc5aVFVLTV3OUNRX0FvSzdxMlpVejFFd3dSMUpzUFV0LU0zNFh0SDhXRWdwaTlWNjdCREs5VGpFd3EwQkJFcWRDM0VxcmhNNnY?oc=5"
     },
     {
       "category": "AI CCTV",
